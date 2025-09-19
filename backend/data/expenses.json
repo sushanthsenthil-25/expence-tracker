@@ -1,0 +1,72 @@
+[
+  {
+    "id": "fe1d2dc7-fcfc-4b36-9d8a-03d6572e019d",
+    "amount": 5000,
+    "description": "fc",
+    "category": "Business",
+    "date": "2025-09-19"
+  },
+  {
+    "id": "2ab7ee38-0700-422a-bb9b-c6f2316c7c95",
+    "amount": 11,
+    "description": "dsrtg",
+    "category": "Transportation",
+    "date": "2025-09-19"
+  },
+  {
+    "id": "9bd777ac-b8f2-4ef3-9457-e494caf9e6ef",
+    "amount": 11,
+    "description": "h",
+    "category": "Transportation",
+    "date": "2025-09-19"
+  },
+  {
+    "id": "d1222603-118e-4e9a-a75d-e96cd13dfcb2",
+    "amount": 13,
+    "description": "kjbmn ",
+    "category": "Shopping",
+    "date": "2025-09-19"
+  },
+  {
+    "id": "de3f70d0-b273-45fa-8e60-5bb730f50f12",
+    "amount": 20,
+    "description": "nc",
+    "category": "Transportation",
+    "date": "2025-09-19"
+  },
+  {
+    "id": "2b8d1e25-7578-4475-9199-1df09ccba6a9",
+    "amount": 52,
+    "description": " vn",
+    "category": "Shopping",
+    "date": "2025-09-19"
+  },
+  {
+    "id": "9f8e89ff-15b5-4814-8e65-30ec41ef7b16",
+    "amount": 252,
+    "description": "c",
+    "category": "Shopping",
+    "date": "2025-09-19"
+  },
+  {
+    "id": "8e340403-b74f-4228-8c76-aa48a0565950",
+    "amount": 12,
+    "description": "fc",
+    "category": "Transportation",
+    "date": "2025-09-19"
+  },
+  {
+    "id": "f1854263-3d16-4c39-b372-1f55cf7683d4",
+    "amount": 120,
+    "description": "hh",
+    "category": "Transportation",
+    "date": "2025-09-19"
+  },
+  {
+    "id": "c2dad2ed-41b5-4b35-9122-15cdaff7d827",
+    "amount": 12,
+    "description": "f",
+    "category": "Shopping",
+    "date": "2025-09-19"
+  }
+]
